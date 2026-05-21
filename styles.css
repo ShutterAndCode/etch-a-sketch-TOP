@@ -1,0 +1,38 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.container{
+    width:90vh;
+    height:90vh;
+    display: flex;
+    flex-wrap: wrap;
+    width: fit-content;
+    align-content: flex-start;
+    align-items: flex-start;
+}
+body{
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+.titleBar{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+#gridSizeButton,#createGridButton,#resetGridButton{
+    max-width: 1000px;
+    font-size: 20px;
+    
+}
+#buttonDiv{
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+    align-items: center;
+    justify-content: center;
+}
